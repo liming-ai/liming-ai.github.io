@@ -28,7 +28,7 @@ During my internship at [ByteDance-Seed](https://seed.bytedance.com/en/), I cont
     <strong><font color="#9C2C23"> [ByteDance Seed] &nbsp; </font></strong>Seeworld
   </p>
   <p>
-    Exploring reward design and RL training for a streaming interactive video world model, where videos are generated autoregressively and new references can arrive at any time.
+    ByteDance Seed Team (<strong>Ming Li</strong> as core contributor, RL)
   </p>
 </div>
 
@@ -126,28 +126,6 @@ During my internship at [ByteDance-Seed](https://seed.bytedance.com/en/), I cont
   </p>
 </div>
 
-<!-- Video Reasoning -->
-<div class="paper-box-text">
-  <p>
-    <strong><font color="#9C2C23"> [Preprint] &nbsp; </font></strong><a href="https://arxiv.org/abs/2511.13853">Can World Simulators Reason? Gen-ViRe: A Generative Visual Reasoning Benchmark</a>
-    <a href="https://github.com/L-CodingSpace/GVR"><img src="https://img.shields.io/github/stars/L-CodingSpace/GVR?style=social" alt="GitHub Stars" /></a>
-  </p>
-  <p>
-    Xinxin Liu, Zhaopan Xu, <strong>Ming Li</strong>, Kai Wang, Yong Jae Lee, Yuzhang Shang
-  </p>
-</div>
-
-<!-- CPO -->
-<div class="paper-box-text">
-  <p>
-    <strong><font color="#9C2C23"> [NeurIPS'25] &nbsp; </font></strong><a href="https://neurips.cc/virtual/2025/poster/117815">CPO: Condition Preference Optimization for Controllable Image Generation</a>
-    <a href="https://github.com/ZonglinL/CPO"><img src="https://img.shields.io/github/stars/ZonglinL/CPO?style=social" alt="GitHub Stars" /></a>
-  </p>
-  <p>
-    Zonglin Lyu, <strong>Ming Li</strong>, Xinxin Liu, Chen Chen
-  </p>
-</div>
-
 <!-- SuperEdit -->
 <div class="paper-box-text">
   <p>
@@ -156,17 +134,6 @@ During my internship at [ByteDance-Seed](https://seed.bytedance.com/en/), I cont
   </p>
   <p>
     <strong>Ming Li</strong>, Xin Gu, Fan Chen, Xiaoying Xing, Longyin Wen, Chen Chen, Sijie Zhu
-  </p>
-</div>
-
-<!-- Multi-Reward -->
-<div class="paper-box-text">
-  <p>
-    <strong><font color="#9C2C23"> [ICLR'25] &nbsp; </font></strong><a href="https://arxiv.org/abs/2411.04713">Multi-Reward as Condition for Instruction-based Image Editing</a>
-    <a href="https://github.com/bytedance/Multi-Reward-Editing"><img src="https://img.shields.io/github/stars/bytedance/Multi-Reward-Editing?style=social" alt="GitHub Stars" /></a>
-  </p>
-  <p>
-    Xin Gu, <strong>Ming Li</strong>, Libo Zhang, Fan Chen, Longyin Wen, Tiejian Luo, Sijie Zhu
   </p>
 </div>
 
@@ -186,15 +153,6 @@ During my internship at [ByteDance-Seed](https://seed.bytedance.com/en/), I cont
     <a href="https://github.com/liming-ai/AlignDet"><img src="https://img.shields.io/github/stars/liming-ai/AlignDet?style=social" alt="GitHub Stars" /></a>
   </p>
   <p><strong>Ming Li<sup>*</sup></strong>, Jie Wu<sup>*</sup>, Xionghui Wang, Chen Chen, Jie Qin, Xuefeng Xiao, Rui Wang, Min Zheng, Xin Pan</p>
-</div>
-
-<!-- FreeSeg -->
-<div class="paper-box-text">
-  <p>
-    <strong><font color="#9C2C23"> [CVPR'23] &nbsp; </font></strong><a href="https://arxiv.org/abs/2303.17225">FreeSeg: Unified, Universal and Open-Vocabulary Image Segmentation.</a>
-    <a href="https://github.com/bytedance/FreeSeg"><img src="https://img.shields.io/github/stars/bytedance/FreeSeg?style=social" alt="GitHub Stars" /></a>
-  </p>
-  <p>Jie Qin<sup>*</sup>, Jie Wu<sup>*</sup>, Pengxiang Yan, <strong>Ming Li</strong>, Ren Yuxi, Xuefeng Xiao, Yitong Wang, Rui Wang, Shilei Wen, Xin Pan, Xingang Wang</p>
 </div>
 
 
