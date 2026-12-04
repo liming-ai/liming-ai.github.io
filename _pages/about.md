@@ -32,10 +32,10 @@ During my internship at [ByteDance-Seed](https://seed.bytedance.com/en/), I cont
   </p>
 </div>
 
-<!-- Seedance 2.5 -->
+<!-- Seedance 1.5 / 2.0 / 2.5 -->
 <div class="paper-box-text">
   <p>
-    <strong><font color="#9C2C23"> [ByteDance Seed] &nbsp; </font></strong><a href="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5">Seedance 2.5</a>
+    <strong><font color="#9C2C23"> [ByteDance Seed] &nbsp; </font></strong>Seedance <a href="https://arxiv.org/abs/2512.13507">1.5</a> / <a href="https://arxiv.org/abs/2604.14148">2.0</a> / <a href="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5">2.5</a>
   </p>
   <p>
     ByteDance Seed Team (<strong>Ming Li</strong> as core contributor, RL)
@@ -49,26 +49,6 @@ During my internship at [ByteDance-Seed](https://seed.bytedance.com/en/), I cont
   </p>
   <p>
     ByteDance Seed Team (<strong>Ming Li</strong> as core contributor, RL)
-  </p>
-</div>
-
-<!-- Seedance 2.0 -->
-<div class="paper-box-text">
-  <p>
-    <strong><font color="#9C2C23"> [ByteDance Seed] &nbsp; </font></strong><a href="https://arxiv.org/abs/2604.14148">Seedance 2.0: Advancing Video Generation for World Complexity</a>
-  </p>
-  <p>
-    Team Seedance (<strong>Ming Li</strong> as core contributor, RL)
-  </p>
-</div>
-
-<!-- Seedance 1.5 -->
-<div class="paper-box-text">
-  <p>
-    <strong><font color="#9C2C23"> [ByteDance Seed] &nbsp; </font></strong><a href="https://arxiv.org/abs/2512.13507">Seedance 1.5 Pro: A Native Audio-Visual Joint Generation Foundation Model</a>
-  </p>
-  <p>
-    Team Seedance (<strong>Ming Li</strong> as core contributor, RL)
   </p>
 </div>
 
