@@ -18,7 +18,7 @@ redirect_from:
 # <font id="about-me" > <font color="#000000"> About Me </font>
 I am a Ph.D. candidate at the University of Central Florida, working on RL for multimodal generation, advised by [Prof. Chen Chen](https://www.crcv.ucf.edu/chenchen/index.html).
 
-During my internship at [ByteDance-Seed](https://seed.bytedance.com/en/), I contributed to RL post-training for the **Seedance** series ([1.5](https://arxiv.org/abs/2512.13507), [2.0](https://arxiv.org/abs/2604.14148), [2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)), [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro), and Seeworld (streaming interactive video world model).
+I was an intern at [ByteDance-Seed](https://seed.bytedance.com/en/), working on post-training for the **Seedance** series ([1.5](https://arxiv.org/abs/2512.13507), [2.0](https://arxiv.org/abs/2604.14148), [2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)), [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro), and Seeworld.
 
 # <font id="tech_reports" ><font color="#000000"> Industry Projects  </font>
 
@@ -93,16 +93,6 @@ During my internship at [ByteDance-Seed](https://seed.bytedance.com/en/), I cont
   </p>
   <p>
     Justin Cui, Jie Wu, <strong>Ming Li</strong>, Tao Yang, Xiaojie Li, Rui Wang, Andrew Bai, Yuanhao Ban, Cho-Jui Hsieh
-  </p>
-</div>
-
-<!-- Semi-DPO -->
-<div class="paper-box-text">
-  <p>
-    <strong><font color="#9C2C23"> [ICLR'26] &nbsp; </font></strong><a href="https://openreview.net/forum?id=rRc04jyoAk">Learning from Noisy Preferences: A Semi-Supervised Learning Approach to Direct Preference Optimization</a>
-  </p>
-  <p>
-    Xinxin Liu, <strong>Ming Li</strong>, Zonglin Lyu, Yuzhang Shang, Chen Chen
   </p>
 </div>
 
