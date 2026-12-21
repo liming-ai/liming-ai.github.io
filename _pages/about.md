@@ -130,7 +130,6 @@ I was an intern at [ByteDance Inc (Seed)](https://seed.bytedance.com/en/), worki
 # <font id="internships" ><font color="#000000"> Internships  </font>
 - *2025.01 - 2026.11*, [ByteDance Inc (Seed)](https://seed.bytedance.com/en/), USA. Mentors: [Jie Wu](https://wujie1010.github.io/), [Rui Wang](https://scholar.google.com/citations?user=nGki_EEAAAAJ&hl=zh-CN).
 - *2024.05 - 2024.12*, [ByteDance Inc (TikTok)](https://www.bytedance.com/en/), USA. Mentor: [Sijie Zhu](https://jeff-zilence.github.io/).
-- *2022.01 - 2023.07*, [ByteDance Inc](https://www.bytedance.com/en/), Shenzhen, China. Mentor: [Jie Wu](https://wujie1010.github.io/).
 
 # <font id="honors" ><font color="#000000"> Honors </font>
 - [NeurIPS 2024 Top Reviewers](https://neurips.cc/Conferences/2024/ProgramCommittee#top-reviewers).
