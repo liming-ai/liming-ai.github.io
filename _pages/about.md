@@ -64,6 +64,17 @@ I interned at [ByteDance Inc (Seed)](https://seed.bytedance.com/en/), where I wo
 
 # <font id="publications" ><font color="#000000"> Selected Publications  </font>
 
+<!-- AgenticRoboRL -->
+<div class="paper-box-text">
+  <p>
+    <strong><font color="#9C2C23"> [arXiv'26] &nbsp; </font></strong><a href="https://arxiv.org/abs/2610.28589">AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics</a>
+    <a href="https://github.com/xinxinliu-ai/AgenticRoboRL"><img src="https://img.shields.io/github/stars/xinxinliu-ai/AgenticRoboRL?style=social" alt="GitHub Stars" /></a>
+  </p>
+  <p>
+    Xinxin Liu, Bingxin Xu, Wenrui Bao, <strong>Ming Li</strong>, Wentao Bao, Chen Chen, Yuzhang Shang
+  </p>
+</div>
+
 <!-- LoL -->
 <div class="paper-box-text">
   <p>
