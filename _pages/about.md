@@ -18,7 +18,7 @@ redirect_from:
 # <font id="about-me" > <font color="#000000"> About Me </font>
 I am a Ph.D. candidate at the University of Central Florida, working on RL for multimodal generation, advised by [Prof. Chen Chen](https://www.crcv.ucf.edu/chenchen/index.html).
 
-I interned at [ByteDance Inc (Seed)](https://seed.bytedance.com/en/), where I worked on RL for **Seedance** ([1.5](https://arxiv.org/abs/2512.13507), [2.0](https://arxiv.org/abs/2604.14148), [2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)), [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro), and [Seed-World-1.0 Preview](https://dreamina.capcut.com/ai-model/seedworld).
+I interned at [ByteDance Inc (Seed)](https://seed.bytedance.com/en/), where I worked on RL for **Seedance** ([1.5](https://arxiv.org/abs/2512.13507), [2.0](https://arxiv.org/abs/2604.14148), [2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)), [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro), and [Seed-World-1.0 Preview](https://seed.bytedance.com/en/seedworld).
 
 # <font id="tech_reports" ><font color="#000000"> Industry Projects  </font>
 
@@ -35,7 +35,7 @@ I interned at [ByteDance Inc (Seed)](https://seed.bytedance.com/en/), where I wo
 <!-- Seed-World-1.0 Preview -->
 <div class="paper-box-text">
   <p>
-    <strong><font color="#9C2C23"> [ByteDance Seed] &nbsp; </font></strong><a href="https://dreamina.capcut.com/ai-model/seedworld">Seed-World-1.0 Preview</a>
+    <strong><font color="#9C2C23"> [ByteDance Seed] &nbsp; </font></strong><a href="https://seed.bytedance.com/en/seedworld">Seed-World-1.0 Preview</a>
   </p>
   <p>
     ByteDance Seed Team (<strong>Ming Li</strong> as core contributor, RL)
